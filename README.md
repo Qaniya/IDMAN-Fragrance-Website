@@ -32,6 +32,6 @@ Then open [http://localhost:8000/naz.html](http://localhost:8000/naz.html).
 
 - `naz.html` — page structure and interactive behavior
 - `naz.css` — the single stylesheet, including responsive breakpoints
-- Image assets — product photography, branding and campaign artwork
+- `images/` — all product photography, branding, icons and campaign artwork
 
 The shopping bag, favorites and newsletter interactions are front-end demonstrations; no commerce or newsletter backend is connected.
