@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Discover IDMAN's luxury fragrances, oud oils and hair mists.">
+  <title>IDMAN | Luxury Fragrance</title>
+  <link rel="stylesheet" href="naz.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="IDMAN home">
+        <img src="logo.png" alt="IDMAN">
+      </a>
+
+      <button class="menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+        <img src="menu.png" alt="">
+      </button>
+
+      <nav class="navbar" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Search products">
+          <img src="search.png" alt="">
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Shopping bag, 0 items">
+          <img src="lock.png" alt="">
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button class="icon-button favorite-button" type="button" aria-label="Favorites">
+          <img src="images.png" alt="">
+        </button>
+      </div>
+    </div>
+    <form class="search-panel" role="search" hidden>
+      <label class="sr-only" for="product-search">Search products</label>
+      <input id="product-search" type="search" placeholder="Search our fragrances">
+      <button type="submit">Search</button>
+      <button class="search-close" type="button" aria-label="Close search">×</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A scent that stays with you</p>
+        <h1>Luxury, bottled<br>for every moment.</h1>
+        <p class="hero-description">Discover your signature fragrance with IDMAN's considered collection of perfumes, oud oils and hair mists.</p>
+        <a class="button button-dark" href="#products">Explore the collection <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-products" aria-label="Featured fragrance collection">
+        <img class="hero-product hero-product-one" src="Perfume Light.png" alt="IDMAN signature perfume">
+        <img class="hero-product hero-product-two" src="Hair Mist.png" alt="IDMAN hair mist">
+        <img class="hero-product hero-product-three" src="Oil.png" alt="IDMAN oud oil">
+      </div>
+      <a class="hero-scroll" href="#products">Scroll to discover <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="section collection" id="products">
+      <div class="section-heading">
+        <p class="eyebrow">The IDMAN edit</p>
+        <h2>Winter Collection</h2>
+        <p>Find a new favourite in our signature fragrance collection.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter products">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All fragrances</button>
+        <button class="filter-button" type="button" data-filter="oil" aria-pressed="false">Oud oil</button>
+        <button class="filter-button" type="button" data-filter="mist" aria-pressed="false">Hair mist</button>
+        <button class="filter-button" type="button" data-filter="perfume" aria-pressed="false">Perfume</button>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="oil" data-name="Oud Oil">
+          <a class="product-image" href="#about" aria-label="Discover Oud Oil">
+            <img src="Oil.png" alt="IDMAN Oud Oil fragrance">
+            <span class="product-badge">Signature</span>
+          </a>
+          <div class="product-info">
+            <div><p class="product-type">Concentrated fragrance</p><h3>Oud Oil</h3></div>
+            <p class="product-price">AED 1,000</p>
+            <button class="add-to-bag" type="button" data-product="Oud Oil">Add to bag <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="mist" data-name="Hair Mist">
+          <a class="product-image" href="#about" aria-label="Discover Hair Mist">
+            <img src="Hair Mist.png" alt="IDMAN Hair Mist fragrance">
+            <span class="product-badge">Everyday luxury</span>
+          </a>
+          <div class="product-info">
+            <div><p class="product-type">Light & lasting</p><h3>Hair Mist</h3></div>
+            <p class="product-price">AED 1,000</p>
+            <button class="add-to-bag" type="button" data-product="Hair Mist">Add to bag <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+        <article class="product-card" data-category="perfume" data-name="Signature Perfume">
+          <a class="product-image" href="#about" aria-label="Discover Signature Perfume">
+            <img src="Perfume Light.png" alt="IDMAN Signature Perfume">
+            <span class="product-badge">Bestseller</span>
+          </a>
+          <div class="product-info">
+            <div><p class="product-type">Eau de parfum</p><h3>Signature Perfume</h3></div>
+            <p class="product-price">AED 1,000</p>
+            <button class="add-to-bag" type="button" data-product="Signature Perfume">Add to bag <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="no-results" hidden>No fragrances match your search. Try another name or category.</p>
+    </section>
+
+    <section class="campaign" id="about">
+      <div class="campaign-image">
+        <img src="tagline.png" alt="IDMAN fragrance collection">
+      </div>
+      <div class="campaign-copy">
+        <p class="eyebrow">Made to be remembered</p>
+        <h2>Find your<br>fragrance.</h2>
+        <p>Thoughtful blends, distinctive notes and a little everyday indulgence. Explore the scents that feel unmistakably yours.</p>
+        <a class="text-link" href="#products">Shop the collection <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="editorial" id="ingredients">
+      <div class="editorial-row">
+        <div class="editorial-image"><img src="la.png" alt="IDMAN fragrance detail"></div>
+        <div class="editorial-copy">
+          <p class="eyebrow">The art of fragrance</p>
+          <h2>Energy that lingers.</h2>
+          <p>Discover expressive scents designed to move with you. Each IDMAN fragrance brings together character, craft and a memorable finish.</p>
+          <p class="editorial-price">From AED 1,000</p>
+          <a class="button button-outline" href="#products">Explore fragrances</a>
+        </div>
+      </div>
+      <div class="editorial-row editorial-row-reverse">
+        <div class="editorial-image"><img src="layer.png" alt="IDMAN fragrance bottle"></div>
+        <div class="editorial-copy">
+          <p class="eyebrow">A personal ritual</p>
+          <h2>Make it yours.</h2>
+          <p>From a soft morning mist to a rich evening oud, find the fragrance for every version of you.</p>
+          <p class="editorial-price">From AED 1,000</p>
+          <a class="button button-outline" href="#products">Shop the edit</a>
+        </div>
+      </div>
+      <div class="editorial-row">
+        <div class="editorial-image"><img src="women.jpg" alt="IDMAN's fragrance collection"></div>
+        <div class="editorial-copy">
+          <p class="eyebrow">Your signature, your story</p>
+          <h2>Quietly unforgettable.</h2>
+          <p>Elevate your everyday with considered fragrance, carefully selected for its depth, warmth and lasting impression.</p>
+          <p class="editorial-price">From AED 1,000</p>
+          <a class="button button-outline" href="#products">Discover IDMAN</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Shopping benefits">
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">✦</span><h3>Complimentary delivery</h3><p>Worldwide shipping</p></div>
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">♡</span><h3>Here to help</h3><p>+(000) 123-4567</p></div>
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">◷</span><h3>Always available</h3><p>Customer support</p></div>
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">↺</span><h3>Easy exchanges</h3><p>Hassle-free returns</p></div>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <p class="eyebrow">A note from IDMAN</p>
+        <h2>Stay close to the scent.</h2>
+        <p>Sign up for new arrivals, fragrance stories and special offers.</p>
+      </div>
+      <form class="newsletter-form">
+        <label class="sr-only" for="newsletter-email">Email address</label>
+        <input id="newsletter-email" type="email" placeholder="Your email address" required>
+        <button type="submit" aria-label="Subscribe to newsletter">Subscribe <span aria-hidden="true">→</span></button>
+        <p class="newsletter-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <a class="footer-brand" href="#home"><img src="logo.png" alt="IDMAN"></a>
+        <p>IDMAN — fragrance for the moments that matter.</p>
+        <address>
+          IDMAN, 1211, Jumeirah Lake Towers<br>
+          Dubai, UAE<br>
+          <a href="tel:+97112192192">+971 121 921 92</a><br>
+          <a href="mailto:idman@gmail.com">idman@gmail.com</a>
+        </address>
+      </div>
+      <div><h2>Help</h2><a href="#contact">Search</a><a href="#contact">Help centre</a><a href="#contact">Privacy policy</a><a href="#contact">Shipping details</a></div>
+      <div><h2>Support</h2><a href="#about">Who we are</a><a href="#about">Brand overview</a><a href="#contact">Refund requests</a><a href="#contact">Returns</a></div>
+      <div><h2>Information</h2><a href="#products">Fragrance guide</a><a href="#products">Frequently asked questions</a><a href="#contact">Order & returns</a><a href="#contact">Store location</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="current-year">2026</span> IDMAN. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.navbar');
+    const closeNavigation = () => {
+      navigation.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open menu');
+    };
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navigation.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNavigation));
+
+    const searchPanel = document.querySelector('.search-panel');
+    const searchInput = document.querySelector('#product-search');
+    const productCards = [...document.querySelectorAll('.product-card')];
+    const noResults = document.querySelector('.no-results');
+    let activeFilter = 'all';
+    const filterProducts = () => {
+      const query = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+      productCards.forEach(card => {
+        const matchesFilter = activeFilter === 'all' || card.dataset.category === activeFilter;
+        const matchesSearch = card.dataset.name.toLowerCase().includes(query);
+        const visible = matchesFilter && matchesSearch;
+        card.hidden = !visible;
+        if (visible) visibleCount += 1;
+      });
+      noResults.hidden = visibleCount > 0;
+    };
+
+    document.querySelector('.search-toggle').addEventListener('click', () => {
+      searchPanel.hidden = !searchPanel.hidden;
+      if (!searchPanel.hidden) searchInput.focus();
+    });
+    document.querySelector('.search-close').addEventListener('click', () => {
+      searchPanel.hidden = true;
+      searchInput.value = '';
+      filterProducts();
+    });
+    searchInput.addEventListener('input', filterProducts);
+    searchPanel.addEventListener('submit', event => {
+      event.preventDefault();
+      document.querySelector('#products').scrollIntoView({ behavior: 'smooth' });
+      searchPanel.hidden = true;
+    });
+
+    document.querySelectorAll('.filter-button').forEach(button => {
+      button.addEventListener('click', () => {
+        activeFilter = button.dataset.filter;
+        document.querySelectorAll('.filter-button').forEach(filterButton => {
+          const selected = filterButton === button;
+          filterButton.classList.toggle('active', selected);
+          filterButton.setAttribute('aria-pressed', String(selected));
+        });
+        filterProducts();
+      });
+    });
+
+    let cartCount = 0;
+    const cartButton = document.querySelector('.cart-button');
+    const cartCountLabel = document.querySelector('.cart-count');
+    const toast = document.querySelector('.toast');
+    let toastTimer;
+    document.querySelectorAll('.add-to-bag').forEach(button => {
+      button.addEventListener('click', () => {
+        cartCount += 1;
+        cartCountLabel.textContent = String(cartCount);
+        cartButton.setAttribute('aria-label', `Shopping bag, ${cartCount} ${cartCount === 1 ? 'item' : 'items'}`);
+        toast.textContent = `${button.dataset.product} added to your bag`;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2600);
+      });
+    });
+
+    document.querySelector('.favorite-button').addEventListener('click', event => {
+      const button = event.currentTarget;
+      const selected = button.classList.toggle('is-selected');
+      button.setAttribute('aria-pressed', String(selected));
+      toast.textContent = selected ? 'Added to your favorites' : 'Removed from your favorites';
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2600);
+    });
+
+    document.querySelector('.newsletter-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      form.querySelector('.newsletter-message').textContent = 'Thank you for subscribing.';
+      form.reset();
+    });
+
+    document.querySelector('#current-year').textContent = String(new Date().getFullYear());
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.product-card, .campaign, .editorial-row, .benefit').forEach(element => {
+      element.classList.add('reveal');
+      revealObserver.observe(element);
+    });
+  </script>
+</body>
+</html>
